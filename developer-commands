@@ -1,0 +1,3 @@
+watchfiles "celery -A config worker --loglevel=info -P solo"
+
+python manage.py runserver
